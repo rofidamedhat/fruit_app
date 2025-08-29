@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "279059128569",
+    "project_id": "fruit-hub-c3d3d",
+    "storage_bucket": "fruit-hub-c3d3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:279059128569:android:58885bcc6eaf0a00540228",
+        "android_client_info": {
+          "package_name": "com.example.tharwat_fruits_hub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "279059128569-c73hm6m6tt2oeiuh9mmtv6arlvbqlf42.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tharwat_fruits_hub",
+            "certificate_hash": "4e27ef8ed253795f4811bd154db782eecf26dc81"
+          }
+        },
+        {
+          "client_id": "279059128569-q1bnn5cull7gfi7dmojii5h20nlk0gvr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlj7kNOnztMOPZkji-4Na75s7ON_61H-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "279059128569-q1bnn5cull7gfi7dmojii5h20nlk0gvr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "279059128569-3ki6j8khakcmcu0jqdpl90mvan19eht0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tharwatFruitsHub"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
